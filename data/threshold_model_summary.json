@@ -1,0 +1,88 @@
+{
+  "source_dataset": "data\\processed\\Cleaned_Dataviz_Dataset_Enriched.csv",
+  "world_bank_sources": {
+    "real_gdp_growth_indicator": "NY.GDP.MKTP.KD.ZG",
+    "real_gdp_per_capita_indicator": "NY.GDP.PCAP.KD (constant 2015 US$)",
+    "historical_income_classification": "https://ddh-openapi.worldbank.org/resources/DR0095334/download",
+    "income_class_year_basis": "World Bank historical analytical classification for the observation calendar year."
+  },
+  "rows": 5751,
+  "year_over_year_unemployment_changes": 5568,
+  "missing_growth_rows": 80,
+  "missing_real_gdp_per_capita_rows": 85,
+  "unclassified_income_rows": 71,
+  "historical_income_group_rows": {
+    "Lower-middle income": 1645,
+    "Upper-middle income": 1173,
+    "High income": 1443,
+    "Low income": 1419,
+    "Unclassified": 71
+  },
+  "responsiveness_ratio_minimum_absolute_growth_pct": 1.0,
+  "responsiveness_valid_rows": 4987,
+  "threshold_model": {
+    "model": "Two-way fixed-effects segmented slope; unemployment change on real GDP growth, with a growth-slope change above a candidate log real-GDP-per-capita threshold.",
+    "sample_rows": 5484,
+    "sample_countries": 181,
+    "sample_years": 31,
+    "candidate_threshold_2015_usd_per_capita": 1110.81,
+    "slope_below": -0.007615988434163891,
+    "slope_below_cluster_se": 0.0031081386608278142,
+    "slope_below_cluster_95ci": [
+      -0.013707940209386406,
+      -0.0015240366589413757
+    ],
+    "slope_above": -0.049819748414648875,
+    "slope_above_cluster_se": 0.011639930775513932,
+    "slope_above_cluster_95ci": [
+      -0.07263401273465618,
+      -0.02700548409464157
+    ],
+    "support_below_rows": 1049,
+    "support_above_rows": 4435,
+    "support_below_countries": 52,
+    "support_above_countries": 160,
+    "weakening_direction_supported": false,
+    "threshold_stable_across_candidate_search_ranges": false,
+    "threshold_conclusion": "No supported weakening threshold: the estimated slope does not move toward zero or the candidate threshold is unstable across search ranges.",
+    "candidate_search_sensitivity": [
+      {
+        "search_percentiles": [
+          10.0,
+          90.0
+        ],
+        "candidate_threshold_2015_usd_per_capita": 2398.0,
+        "slope_below": -0.021663822221440688,
+        "slope_above": -0.05925024165461849
+      },
+      {
+        "search_percentiles": [
+          15.0,
+          85.0
+        ],
+        "candidate_threshold_2015_usd_per_capita": 1110.81,
+        "slope_below": -0.007615988434163891,
+        "slope_above": -0.049819748414648875
+      },
+      {
+        "search_percentiles": [
+          20.0,
+          80.0
+        ],
+        "candidate_threshold_2015_usd_per_capita": 2398.0,
+        "slope_below": -0.021663822221440688,
+        "slope_above": -0.05925024165461849
+      },
+      {
+        "search_percentiles": [
+          25.0,
+          75.0
+        ],
+        "candidate_threshold_2015_usd_per_capita": 2575.17,
+        "slope_below": -0.021860530250799665,
+        "slope_above": -0.059844271025405404
+      }
+    ]
+  },
+  "generated_xlsx_for_cas": "data\\processed\\Cleaned_Dataviz_Dataset_Research_Ready.xlsx"
+}

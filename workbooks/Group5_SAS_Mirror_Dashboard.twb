@@ -1,0 +1,2752 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.1022.1144                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='43eaf485795b51aff760fbad4515f001628e31746ea920d614fdd8d97c5ab688' _.fcp.WorkbookFingerprinting.true...creator-author-id='43eaf485795b51aff760fbad4515f001628e31746ea920d614fdd8d97c5ab688' _.fcp.WorkbookFingerprinting.true...creator-license-type='paid' _.fcp.WorkbookFingerprinting.true...creator-machine-id='43eaf485795b51aff760fbad4515f001628e31746ea920d614fdd8d97c5ab688' _.fcp.WorkbookFingerprinting.true...license-type='paid' _.fcp.WorkbookFingerprinting.true...machine-id='43eaf485795b51aff760fbad4515f001628e31746ea920d614fdd8d97c5ab688' original-version='18.1' source-build='2026.2.4 (20262.26.1022.1144)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='DASH_KPI (Group5_Tableau_Dashboard_Data)' inline='true' name='federated.2860d85ab9ed41a19496bcde' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Group5_Tableau_Dashboard_Data' name='excel-direct.677a9778d60e4617926a414b'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Documents/Compsci/CSELEC3C/Project/ProjectProposal/data/processed/Group5_Tableau_Dashboard_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.677a9778d60e4617926a414b' name='DASH_KPI' table='[DASH_KPI$]' type='table'>
+          <columns gridOrigin='A1:E6:no:A1:E6:0' header='yes' outcome='6'>
+            <column datatype='string' name='Income_group' ordinal='0' />
+            <column datatype='real' name='Median_Responsiveness' ordinal='1' />
+            <column datatype='real' name='Pct_Growth_Years_Decoupled' ordinal='2' />
+            <column datatype='integer' name='N_Resp' ordinal='3' />
+            <column datatype='integer' name='N_Growth_Years' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[DASH_KPI]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:E6:no:A1:E6:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Income_group]</local-name>
+            <parent-name>[DASH_KPI]</parent-name>
+            <remote-alias>Income_group</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!KPI_FFAB85DD36E640818026C356208C07B6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Median_Responsiveness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Median_Responsiveness]</local-name>
+            <parent-name>[DASH_KPI]</parent-name>
+            <remote-alias>Median_Responsiveness</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!KPI_FFAB85DD36E640818026C356208C07B6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pct_Growth_Years_Decoupled</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Pct_Growth_Years_Decoupled]</local-name>
+            <parent-name>[DASH_KPI]</parent-name>
+            <remote-alias>Pct_Growth_Years_Decoupled</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!KPI_FFAB85DD36E640818026C356208C07B6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>N_Resp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[N_Resp]</local-name>
+            <parent-name>[DASH_KPI]</parent-name>
+            <remote-alias>N_Resp</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!KPI_FFAB85DD36E640818026C356208C07B6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>N_Growth_Years</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[N_Growth_Years]</local-name>
+            <parent-name>[DASH_KPI]</parent-name>
+            <remote-alias>N_Growth_Years</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!KPI_FFAB85DD36E640818026C356208C07B6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+      <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+      <column caption='N Growth Years' datatype='integer' name='[N_Growth_Years]' role='measure' type='quantitative' />
+      <column caption='N Resp' datatype='integer' name='[N_Resp]' role='measure' type='quantitative' />
+      <column caption='Pct Growth Years Decoupled' datatype='real' name='[Pct_Growth_Years_Decoupled]' role='measure' type='quantitative' />
+      <column caption='DASH_KPI' datatype='table' name='[__tableau_internal_object_id__].[DASH!KPI_FFAB85DD36E640818026C356208C07B6]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='DASH_KPI' id='DASH!KPI_FFAB85DD36E640818026C356208C07B6'>
+            <properties context=''>
+              <relation connection='excel-direct.677a9778d60e4617926a414b' name='DASH_KPI' table='[DASH_KPI$]' type='table'>
+                <columns gridOrigin='A1:E6:no:A1:E6:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Income_group' ordinal='0' />
+                  <column datatype='real' name='Median_Responsiveness' ordinal='1' />
+                  <column datatype='real' name='Pct_Growth_Years_Decoupled' ordinal='2' />
+                  <column datatype='integer' name='N_Resp' ordinal='3' />
+                  <column datatype='integer' name='N_Growth_Years' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='DASH_RQ2 (Group5_Tableau_Dashboard_Data)' inline='true' name='federated.f8141c342f1b41c18aa49902' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Group5_Tableau_Dashboard_Data' name='excel-direct.666a142a9ee6433a907beefe'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Documents/Compsci/CSELEC3C/Project/ProjectProposal/data/processed/Group5_Tableau_Dashboard_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.666a142a9ee6433a907beefe' name='DASH_RQ2' table='[DASH_RQ2$]' type='table'>
+          <columns gridOrigin='A1:J11:no:A1:J11:0' header='yes' outcome='6'>
+            <column datatype='integer' name='Decile' ordinal='0' />
+            <column datatype='string' name='Level' ordinal='1' />
+            <column datatype='real' name='GDPpc_Min' ordinal='2' />
+            <column datatype='real' name='GDPpc_Max' ordinal='3' />
+            <column datatype='real' name='GDPpc_Median' ordinal='4' />
+            <column datatype='real' name='Median_Responsiveness' ordinal='5' />
+            <column datatype='real' name='Resp_Q1' ordinal='6' />
+            <column datatype='real' name='Resp_Q3' ordinal='7' />
+            <column datatype='integer' name='N_Resp' ordinal='8' />
+            <column datatype='real' name='Pct_Growth_Years_Decoupled' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:J11:no:A1:J11:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Decile</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Decile]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>Decile</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Level</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Level]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>Level</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>GDPpc_Min</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[GDPpc_Min]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>GDPpc_Min</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>GDPpc_Max</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[GDPpc_Max]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>GDPpc_Max</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>GDPpc_Median</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[GDPpc_Median]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>GDPpc_Median</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Median_Responsiveness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Median_Responsiveness]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>Median_Responsiveness</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Resp_Q1</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Resp_Q1]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>Resp_Q1</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Resp_Q3</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Resp_Q3]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>Resp_Q3</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>N_Resp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[N_Resp]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>N_Resp</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pct_Growth_Years_Decoupled</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Pct_Growth_Years_Decoupled]</local-name>
+            <parent-name>[DASH_RQ2]</parent-name>
+            <remote-alias>Pct_Growth_Years_Decoupled</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Decile' datatype='integer' name='[Decile]' role='dimension' type='ordinal' />
+      <column caption='GDPpc Max' datatype='real' name='[GDPpc_Max]' role='measure' type='quantitative' />
+      <column caption='GDPpc Median' datatype='real' name='[GDPpc_Median]' role='measure' type='quantitative' />
+      <column caption='GDPpc Min' datatype='real' name='[GDPpc_Min]' role='measure' type='quantitative' />
+      <column caption='Level' datatype='string' name='[Level]' role='dimension' type='nominal' />
+      <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+      <column caption='N Resp' datatype='integer' name='[N_Resp]' role='measure' type='quantitative' />
+      <column caption='Pct Growth Years Decoupled' datatype='real' name='[Pct_Growth_Years_Decoupled]' role='measure' type='quantitative' />
+      <column caption='Resp Q1' datatype='real' name='[Resp_Q1]' role='measure' type='quantitative' />
+      <column caption='Resp Q3' datatype='real' name='[Resp_Q3]' role='measure' type='quantitative' />
+      <column caption='DASH_RQ2' datatype='table' name='[__tableau_internal_object_id__].[DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='DASH_RQ2' id='DASH!RQ2_3D8DA497F70B4F3CB1D3CDA6F258ED8F'>
+            <properties context=''>
+              <relation connection='excel-direct.666a142a9ee6433a907beefe' name='DASH_RQ2' table='[DASH_RQ2$]' type='table'>
+                <columns gridOrigin='A1:J11:no:A1:J11:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='Decile' ordinal='0' />
+                  <column datatype='string' name='Level' ordinal='1' />
+                  <column datatype='real' name='GDPpc_Min' ordinal='2' />
+                  <column datatype='real' name='GDPpc_Max' ordinal='3' />
+                  <column datatype='real' name='GDPpc_Median' ordinal='4' />
+                  <column datatype='real' name='Median_Responsiveness' ordinal='5' />
+                  <column datatype='real' name='Resp_Q1' ordinal='6' />
+                  <column datatype='real' name='Resp_Q3' ordinal='7' />
+                  <column datatype='integer' name='N_Resp' ordinal='8' />
+                  <column datatype='real' name='Pct_Growth_Years_Decoupled' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='DASH_SCATTER_SECTOR (Group5_Tableau_Dashboard_Data)' inline='true' name='federated.deb130c32a5a47f38961d7c8' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Group5_Tableau_Dashboard_Data' name='excel-direct.106e0548bf47475598aec22b'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Documents/Compsci/CSELEC3C/Project/ProjectProposal/data/processed/Group5_Tableau_Dashboard_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.106e0548bf47475598aec22b' name='DASH_SCATTER_SECTOR' table='[DASH_SCATTER_SECTOR$]' type='table'>
+          <columns gridOrigin='A1:G4022:no:A1:G4022:0' header='yes' outcome='6'>
+            <column datatype='string' name='Country' ordinal='0' />
+            <column datatype='integer' name='Year' ordinal='1' />
+            <column datatype='string' name='Income_group' ordinal='2' />
+            <column datatype='real' name='Agri' ordinal='3' />
+            <column datatype='real' name='Ind' ordinal='4' />
+            <column datatype='real' name='Serv' ordinal='5' />
+            <column datatype='real' name='Resp' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G4022:no:A1:G4022:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Income_group]</local-name>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias>Income_group</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Agri</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Agri]</local-name>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias>Agri</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ind</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Ind]</local-name>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias>Ind</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Serv</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Serv]</local-name>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias>Serv</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Resp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Resp]</local-name>
+            <parent-name>[DASH_SCATTER_SECTOR]</parent-name>
+            <remote-alias>Resp</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Agri' datatype='real' name='[Agri]' role='measure' type='quantitative' />
+      <column caption='Country' datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+      <column caption='Ind' datatype='real' name='[Ind]' role='measure' type='quantitative' />
+      <column caption='Resp' datatype='real' name='[Resp]' role='measure' type='quantitative' />
+      <column caption='Serv' datatype='real' name='[Serv]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[Year]' role='dimension' type='ordinal' />
+      <column caption='DASH_SCATTER_SECTOR' datatype='table' name='[__tableau_internal_object_id__].[DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='DASH_SCATTER_SECTOR' id='DASH!SCATTER!SECTOR_A1D395927CE742E39C2E82C2DE840FF2'>
+            <properties context=''>
+              <relation connection='excel-direct.106e0548bf47475598aec22b' name='DASH_SCATTER_SECTOR' table='[DASH_SCATTER_SECTOR$]' type='table'>
+                <columns gridOrigin='A1:G4022:no:A1:G4022:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Country' ordinal='0' />
+                  <column datatype='integer' name='Year' ordinal='1' />
+                  <column datatype='string' name='Income_group' ordinal='2' />
+                  <column datatype='real' name='Agri' ordinal='3' />
+                  <column datatype='real' name='Ind' ordinal='4' />
+                  <column datatype='real' name='Serv' ordinal='5' />
+                  <column datatype='real' name='Resp' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='DASH_RQ3 (Group5_Tableau_Dashboard_Data)' inline='true' name='federated.e9462babea7b4a9e9c0cfb4e' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Group5_Tableau_Dashboard_Data' name='excel-direct.4210a0ddc16c4ea2a9cb8e70'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Documents/Compsci/CSELEC3C/Project/ProjectProposal/data/processed/Group5_Tableau_Dashboard_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.4210a0ddc16c4ea2a9cb8e70' name='DASH_RQ3' table='[DASH_RQ3$]' type='table'>
+          <columns gridOrigin='A1:F34:no:A1:F34:0' header='yes' outcome='6'>
+            <column datatype='string' name='Sector' ordinal='0' />
+            <column datatype='integer' name='Band_Order' ordinal='1' />
+            <column datatype='string' name='Band' ordinal='2' />
+            <column datatype='string' name='Income_group' ordinal='3' />
+            <column datatype='integer' name='N' ordinal='4' />
+            <column datatype='real' name='Median_Responsiveness' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[DASH_RQ3]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:F34:no:A1:F34:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Sector]</local-name>
+            <parent-name>[DASH_RQ3]</parent-name>
+            <remote-alias>Sector</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ3_95EA25AB25F44172B468094EEF2AA735]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Band_Order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Band_Order]</local-name>
+            <parent-name>[DASH_RQ3]</parent-name>
+            <remote-alias>Band_Order</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ3_95EA25AB25F44172B468094EEF2AA735]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Band]</local-name>
+            <parent-name>[DASH_RQ3]</parent-name>
+            <remote-alias>Band</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ3_95EA25AB25F44172B468094EEF2AA735]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Income_group]</local-name>
+            <parent-name>[DASH_RQ3]</parent-name>
+            <remote-alias>Income_group</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ3_95EA25AB25F44172B468094EEF2AA735]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>N</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[N]</local-name>
+            <parent-name>[DASH_RQ3]</parent-name>
+            <remote-alias>N</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ3_95EA25AB25F44172B468094EEF2AA735]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Median_Responsiveness</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Median_Responsiveness]</local-name>
+            <parent-name>[DASH_RQ3]</parent-name>
+            <remote-alias>Median_Responsiveness</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ3_95EA25AB25F44172B468094EEF2AA735]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Band' datatype='string' name='[Band]' role='dimension' type='nominal' />
+      <column caption='Band Order' datatype='integer' name='[Band_Order]' role='dimension' type='ordinal' />
+      <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+      <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+      <column caption='N' datatype='integer' name='[N]' role='measure' type='quantitative' />
+      <column caption='Sector' datatype='string' name='[Sector]' role='dimension' type='nominal' />
+      <column caption='DASH_RQ3' datatype='table' name='[__tableau_internal_object_id__].[DASH!RQ3_95EA25AB25F44172B468094EEF2AA735]' role='measure' type='quantitative' />
+      <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Income_group:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;1. Low income&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;4. High income&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;3. Upper-middle&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;2. Lower-middle&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='DASH_RQ3' id='DASH!RQ3_95EA25AB25F44172B468094EEF2AA735'>
+            <properties context=''>
+              <relation connection='excel-direct.4210a0ddc16c4ea2a9cb8e70' name='DASH_RQ3' table='[DASH_RQ3$]' type='table'>
+                <columns gridOrigin='A1:F34:no:A1:F34:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Sector' ordinal='0' />
+                  <column datatype='integer' name='Band_Order' ordinal='1' />
+                  <column datatype='string' name='Band' ordinal='2' />
+                  <column datatype='string' name='Income_group' ordinal='3' />
+                  <column datatype='integer' name='N' ordinal='4' />
+                  <column datatype='real' name='Median_Responsiveness' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='DASH_RQ1_LONG (Group5_Tableau_Dashboard_Data)' inline='true' name='federated.e0488acc8753467ca985c9f0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Group5_Tableau_Dashboard_Data' name='excel-direct.99be63cb1765498eb510f75d'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Documents/Compsci/CSELEC3C/Project/ProjectProposal/data/processed/Group5_Tableau_Dashboard_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.99be63cb1765498eb510f75d' name='DASH_RQ1_LONG' table='[DASH_RQ1_LONG$]' type='table'>
+          <columns gridOrigin='A1:E25:no:A1:E25:0' header='yes' outcome='2'>
+            <column datatype='string' name='Income_group' ordinal='0' />
+            <column datatype='string' name='Sector' ordinal='1' />
+            <column datatype='string' name='Group_Sector' ordinal='2' />
+            <column datatype='integer' name='Year' ordinal='3' />
+            <column datatype='real' name='Share_Pct' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[DASH_RQ1_LONG]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>1</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:E25:no:A1:E25:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Income_group]</local-name>
+            <parent-name>[DASH_RQ1_LONG]</parent-name>
+            <remote-alias>Income_group</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!LONG_2EEBEC850DA14C3EAA6D757C6D29F7BF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Sector]</local-name>
+            <parent-name>[DASH_RQ1_LONG]</parent-name>
+            <remote-alias>Sector</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!LONG_2EEBEC850DA14C3EAA6D757C6D29F7BF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Group_Sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Group_Sector]</local-name>
+            <parent-name>[DASH_RQ1_LONG]</parent-name>
+            <remote-alias>Group_Sector</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!LONG_2EEBEC850DA14C3EAA6D757C6D29F7BF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[DASH_RQ1_LONG]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!LONG_2EEBEC850DA14C3EAA6D757C6D29F7BF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Share_Pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Share_Pct]</local-name>
+            <parent-name>[DASH_RQ1_LONG]</parent-name>
+            <remote-alias>Share_Pct</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!LONG_2EEBEC850DA14C3EAA6D757C6D29F7BF]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Group Sector' datatype='string' name='[Group_Sector]' role='dimension' type='nominal' />
+      <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+      <column caption='Sector' datatype='string' name='[Sector]' role='dimension' type='nominal' />
+      <column caption='Share Pct' datatype='real' name='[Share_Pct]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[Year]' role='dimension' type='ordinal' />
+      <column caption='DASH_RQ1_LONG' datatype='table' name='[__tableau_internal_object_id__].[DASH!RQ1!LONG_2EEBEC850DA14C3EAA6D757C6D29F7BF]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='DASH_RQ1_LONG' id='DASH!RQ1!LONG_2EEBEC850DA14C3EAA6D757C6D29F7BF'>
+            <properties context=''>
+              <relation connection='excel-direct.99be63cb1765498eb510f75d' name='DASH_RQ1_LONG' table='[DASH_RQ1_LONG$]' type='table'>
+                <columns gridOrigin='A1:E25:no:A1:E25:0' header='yes' outcome='2'>
+                  <column datatype='string' name='Income_group' ordinal='0' />
+                  <column datatype='string' name='Sector' ordinal='1' />
+                  <column datatype='string' name='Group_Sector' ordinal='2' />
+                  <column datatype='integer' name='Year' ordinal='3' />
+                  <column datatype='real' name='Share_Pct' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='DASH_RQ1_N (Group5_Tableau_Dashboard_Data)' inline='true' name='federated.716526601b654feaa58ce676' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Group5_Tableau_Dashboard_Data' name='excel-direct.a800c46b59584f2d97e20ddf'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Documents/Compsci/CSELEC3C/Project/ProjectProposal/data/processed/Group5_Tableau_Dashboard_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.a800c46b59584f2d97e20ddf' name='DASH_RQ1_N' table='[DASH_RQ1_N$]' type='table'>
+          <columns gridOrigin='A1:C5:no:A1:C5:0' header='yes' outcome='6'>
+            <column datatype='string' name='Income_group' ordinal='0' />
+            <column datatype='integer' name='Countries_1991' ordinal='1' />
+            <column datatype='integer' name='Countries_2022' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[DASH_RQ1_N]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:C5:no:A1:C5:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Income_group]</local-name>
+            <parent-name>[DASH_RQ1_N]</parent-name>
+            <remote-alias>Income_group</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!N_6A87029FE6E24CF791FCC5B21230ECAF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Countries_1991</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Countries_1991]</local-name>
+            <parent-name>[DASH_RQ1_N]</parent-name>
+            <remote-alias>Countries_1991</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!N_6A87029FE6E24CF791FCC5B21230ECAF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Countries_2022</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Countries_2022]</local-name>
+            <parent-name>[DASH_RQ1_N]</parent-name>
+            <remote-alias>Countries_2022</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!RQ1!N_6A87029FE6E24CF791FCC5B21230ECAF]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Countries 1991' datatype='integer' name='[Countries_1991]' role='measure' type='quantitative' />
+      <column caption='Countries 2022' datatype='integer' name='[Countries_2022]' role='measure' type='quantitative' />
+      <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+      <column caption='DASH_RQ1_N' datatype='table' name='[__tableau_internal_object_id__].[DASH!RQ1!N_6A87029FE6E24CF791FCC5B21230ECAF]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='DASH_RQ1_N' id='DASH!RQ1!N_6A87029FE6E24CF791FCC5B21230ECAF'>
+            <properties context=''>
+              <relation connection='excel-direct.a800c46b59584f2d97e20ddf' name='DASH_RQ1_N' table='[DASH_RQ1_N$]' type='table'>
+                <columns gridOrigin='A1:C5:no:A1:C5:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Income_group' ordinal='0' />
+                  <column datatype='integer' name='Countries_1991' ordinal='1' />
+                  <column datatype='integer' name='Countries_2022' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='DASH_SCATTER_GROWTH (Group5_Tableau_Dashboard_Data)' inline='true' name='federated.f29e3d51fced42428634b5fc' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Group5_Tableau_Dashboard_Data' name='excel-direct.3d1d410baedf47deb75dd35b'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Documents/Compsci/CSELEC3C/Project/ProjectProposal/data/processed/Group5_Tableau_Dashboard_Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.3d1d410baedf47deb75dd35b' name='DASH_SCATTER_GROWTH' table='[DASH_SCATTER_GROWTH$]' type='table'>
+          <columns gridOrigin='A1:E5240:no:A1:E5240:0' header='yes' outcome='6'>
+            <column datatype='string' name='Country' ordinal='0' />
+            <column datatype='integer' name='Year' ordinal='1' />
+            <column datatype='string' name='Income_group' ordinal='2' />
+            <column datatype='real' name='Growth' ordinal='3' />
+            <column datatype='real' name='dU' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[DASH_SCATTER_GROWTH]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:E5240:no:A1:E5240:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[DASH_SCATTER_GROWTH]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!GROWTH_30F354A3B00A4883B3B1C088C83D8680]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[DASH_SCATTER_GROWTH]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!GROWTH_30F354A3B00A4883B3B1C088C83D8680]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Income_group]</local-name>
+            <parent-name>[DASH_SCATTER_GROWTH]</parent-name>
+            <remote-alias>Income_group</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!GROWTH_30F354A3B00A4883B3B1C088C83D8680]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Growth</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Growth]</local-name>
+            <parent-name>[DASH_SCATTER_GROWTH]</parent-name>
+            <remote-alias>Growth</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!GROWTH_30F354A3B00A4883B3B1C088C83D8680]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dU</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dU]</local-name>
+            <parent-name>[DASH_SCATTER_GROWTH]</parent-name>
+            <remote-alias>dU</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[DASH!SCATTER!GROWTH_30F354A3B00A4883B3B1C088C83D8680]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Country' datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Growth' datatype='real' name='[Growth]' role='measure' type='quantitative' />
+      <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+      <column caption='Year' datatype='integer' name='[Year]' role='dimension' type='ordinal' />
+      <column caption='DASH_SCATTER_GROWTH' datatype='table' name='[__tableau_internal_object_id__].[DASH!SCATTER!GROWTH_30F354A3B00A4883B3B1C088C83D8680]' role='measure' type='quantitative' />
+      <column caption='dU' datatype='real' name='[dU]' role='measure' type='quantitative' />
+      <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Income_group:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;1. Low income&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;4. High income&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;3. Upper-middle&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;2. Lower-middle&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='DASH_SCATTER_GROWTH' id='DASH!SCATTER!GROWTH_30F354A3B00A4883B3B1C088C83D8680'>
+            <properties context=''>
+              <relation connection='excel-direct.3d1d410baedf47deb75dd35b' name='DASH_SCATTER_GROWTH' table='[DASH_SCATTER_GROWTH$]' type='table'>
+                <columns gridOrigin='A1:E5240:no:A1:E5240:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Country' ordinal='0' />
+                  <column datatype='integer' name='Year' ordinal='1' />
+                  <column datatype='string' name='Income_group' ordinal='2' />
+                  <column datatype='real' name='Growth' ordinal='3' />
+                  <column datatype='real' name='dU' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='1a. KPI Tiles'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>Share of Positive-Growth Years With No Fall in Unemployment (%)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_KPI (Group5_Tableau_Dashboard_Data)' name='federated.2860d85ab9ed41a19496bcde' />
+          </datasources>
+          <datasource-dependencies datasource='federated.2860d85ab9ed41a19496bcde'>
+            <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+            <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+            <column caption='N Growth Years' datatype='integer' name='[N_Growth_Years]' role='measure' type='quantitative' />
+            <column caption='Pct Growth Years Decoupled' datatype='real' name='[Pct_Growth_Years_Decoupled]' role='measure' type='quantitative' />
+            <column-instance column='[Median_Responsiveness]' derivation='Avg' name='[avg:Median_Responsiveness:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Pct_Growth_Years_Decoupled]' derivation='Avg' name='[avg:Pct_Growth_Years_Decoupled:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[N_Growth_Years]' derivation='Sum' name='[sum:N_Growth_Years:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.2860d85ab9ed41a19496bcde].[none:Income_group:nk]' />
+              <text column='[federated.2860d85ab9ed41a19496bcde].[avg:Pct_Growth_Years_Decoupled:qk]' />
+              <lod column='[federated.2860d85ab9ed41a19496bcde].[avg:Median_Responsiveness:qk]' />
+              <lod column='[federated.2860d85ab9ed41a19496bcde].[sum:N_Growth_Years:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.2860d85ab9ed41a19496bcde].[avg:Pct_Growth_Years_Decoupled:qk]</rows>
+        <cols>[federated.2860d85ab9ed41a19496bcde].[none:Income_group:nk]</cols>
+      </table>
+      <simple-id uuid='{8563F8BA-3F65-4551-B7EC-A9B4A6729985}' />
+    </worksheet>
+    <worksheet name='1b. Decile Decoupling'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>Growth Years Without Unemployment Fall (%), Poorest (D01) to Richest (D10)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_RQ2 (Group5_Tableau_Dashboard_Data)' name='federated.f8141c342f1b41c18aa49902' />
+          </datasources>
+          <datasource-dependencies datasource='federated.f8141c342f1b41c18aa49902'>
+            <column caption='Level' datatype='string' name='[Level]' role='dimension' type='nominal' />
+            <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+            <column caption='Pct Growth Years Decoupled' datatype='real' name='[Pct_Growth_Years_Decoupled]' role='measure' type='quantitative' />
+            <column-instance column='[Median_Responsiveness]' derivation='Avg' name='[avg:Median_Responsiveness:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Pct_Growth_Years_Decoupled]' derivation='Avg' name='[avg:Pct_Growth_Years_Decoupled:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Level]' derivation='None' name='[none:Level:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <text column='[federated.f8141c342f1b41c18aa49902].[avg:Pct_Growth_Years_Decoupled:qk]' />
+              <lod column='[federated.f8141c342f1b41c18aa49902].[avg:Median_Responsiveness:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#C2410C' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.f8141c342f1b41c18aa49902].[avg:Pct_Growth_Years_Decoupled:qk]</rows>
+        <cols>[federated.f8141c342f1b41c18aa49902].[none:Level:nk]</cols>
+      </table>
+      <simple-id uuid='{A105D0D4-102C-432D-AD8E-65087F321D4F}' />
+    </worksheet>
+    <worksheet name='2a. Q1 Sector Shifts'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>Employment Share by Income Group &amp; Sector: 1991 (Grey) vs. 2022 (Teal)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_RQ1_LONG (Group5_Tableau_Dashboard_Data)' name='federated.e0488acc8753467ca985c9f0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e0488acc8753467ca985c9f0'>
+            <column caption='Group Sector' datatype='string' name='[Group_Sector]' role='dimension' type='nominal' />
+            <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+            <column caption='Share Pct' datatype='real' name='[Share_Pct]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[Year]' role='dimension' type='ordinal' />
+            <column-instance column='[Share_Pct]' derivation='Avg' name='[avg:Share_Pct:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Group_Sector]' derivation='None' name='[none:Group_Sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.e0488acc8753467ca985c9f0].[none:Income_group:nk]'>
+            <groupfilter function='level-members' level='[none:Income_group:nk]' />
+          </filter>
+          <slices>
+            <column>[federated.e0488acc8753467ca985c9f0].[none:Income_group:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.e0488acc8753467ca985c9f0].[none:Year:ok]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.e0488acc8753467ca985c9f0].[none:Group_Sector:nk] / [federated.e0488acc8753467ca985c9f0].[none:Year:ok])</rows>
+        <cols>[federated.e0488acc8753467ca985c9f0].[avg:Share_Pct:qk]</cols>
+      </table>
+      <simple-id uuid='{71A3844B-960C-46F8-B48D-205721D41F90}' />
+    </worksheet>
+    <worksheet name='2b. Q1 Country Counts'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>Countries per Group in 2022 (Hover for 1991; Note Upper-Middle 24 to 47)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_RQ1_N (Group5_Tableau_Dashboard_Data)' name='federated.716526601b654feaa58ce676' />
+          </datasources>
+          <datasource-dependencies datasource='federated.716526601b654feaa58ce676'>
+            <column caption='Countries 1991' datatype='integer' name='[Countries_1991]' role='measure' type='quantitative' />
+            <column caption='Countries 2022' datatype='integer' name='[Countries_2022]' role='measure' type='quantitative' />
+            <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+            <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Countries_1991]' derivation='Sum' name='[sum:Countries_1991:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Countries_2022]' derivation='Sum' name='[sum:Countries_2022:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.716526601b654feaa58ce676].[none:Income_group:nk]' />
+              <text column='[federated.716526601b654feaa58ce676].[sum:Countries_2022:qk]' />
+              <lod column='[federated.716526601b654feaa58ce676].[sum:Countries_1991:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.716526601b654feaa58ce676].[none:Income_group:nk]</rows>
+        <cols>[federated.716526601b654feaa58ce676].[sum:Countries_2022:qk]</cols>
+      </table>
+      <simple-id uuid='{0C71B4F6-92F3-40C4-AEF0-D5EAF9F62295}' />
+    </worksheet>
+    <worksheet name='3a. Q2 Decile Trend'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>RQ2: Median Responsiveness (pp per 1% Growth) Across GDP-per-Capita Deciles</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_RQ2 (Group5_Tableau_Dashboard_Data)' name='federated.f8141c342f1b41c18aa49902' />
+          </datasources>
+          <datasource-dependencies datasource='federated.f8141c342f1b41c18aa49902'>
+            <column caption='Level' datatype='string' name='[Level]' role='dimension' type='nominal' />
+            <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+            <column caption='N Resp' datatype='integer' name='[N_Resp]' role='measure' type='quantitative' />
+            <column caption='Pct Growth Years Decoupled' datatype='real' name='[Pct_Growth_Years_Decoupled]' role='measure' type='quantitative' />
+            <column caption='Resp Q1' datatype='real' name='[Resp_Q1]' role='measure' type='quantitative' />
+            <column caption='Resp Q3' datatype='real' name='[Resp_Q3]' role='measure' type='quantitative' />
+            <column-instance column='[Median_Responsiveness]' derivation='Avg' name='[avg:Median_Responsiveness:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Pct_Growth_Years_Decoupled]' derivation='Avg' name='[avg:Pct_Growth_Years_Decoupled:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Resp_Q1]' derivation='Avg' name='[avg:Resp_Q1:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Resp_Q3]' derivation='Avg' name='[avg:Resp_Q3:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Level]' derivation='None' name='[none:Level:nk]' pivot='key' type='nominal' />
+            <column-instance column='[N_Resp]' derivation='Sum' name='[sum:N_Resp:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <text column='[federated.f8141c342f1b41c18aa49902].[avg:Median_Responsiveness:qk]' />
+              <lod column='[federated.f8141c342f1b41c18aa49902].[avg:Resp_Q1:qk]' />
+              <lod column='[federated.f8141c342f1b41c18aa49902].[avg:Resp_Q3:qk]' />
+              <lod column='[federated.f8141c342f1b41c18aa49902].[sum:N_Resp:qk]' />
+              <lod column='[federated.f8141c342f1b41c18aa49902].[avg:Pct_Growth_Years_Decoupled:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#1D4ED8' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.f8141c342f1b41c18aa49902].[avg:Median_Responsiveness:qk]</rows>
+        <cols>[federated.f8141c342f1b41c18aa49902].[none:Level:nk]</cols>
+      </table>
+      <simple-id uuid='{3D847DFB-F546-4837-BCDD-9BAFDFFE9CDA}' />
+    </worksheet>
+    <worksheet name='4a. Q3 Services'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>RQ3 Services Share: Stronger Response in Richer Tiers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_RQ3 (Group5_Tableau_Dashboard_Data)' name='federated.e9462babea7b4a9e9c0cfb4e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e9462babea7b4a9e9c0cfb4e'>
+            <column caption='Band' datatype='string' name='[Band]' role='dimension' type='nominal' />
+            <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+            <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+            <column caption='N' datatype='integer' name='[N]' role='measure' type='quantitative' />
+            <column caption='Sector' datatype='string' name='[Sector]' role='dimension' type='nominal' />
+            <column-instance column='[Median_Responsiveness]' derivation='Avg' name='[avg:Median_Responsiveness:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Band]' derivation='None' name='[none:Band:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sector]' derivation='None' name='[none:Sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[N]' derivation='Sum' name='[sum:N:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]'>
+            <groupfilter function='level-members' level='[none:Income_group:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Sector:nk]'>
+            <groupfilter function='member' level='[none:Sector:nk]' member='&quot;Services&quot;' />
+          </filter>
+          <slices>
+            <column>[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]</column>
+            <column>[federated.e9462babea7b4a9e9c0cfb4e].[none:Sector:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]' />
+              <lod column='[federated.e9462babea7b4a9e9c0cfb4e].[sum:N:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.e9462babea7b4a9e9c0cfb4e].[avg:Median_Responsiveness:qk]</rows>
+        <cols>[federated.e9462babea7b4a9e9c0cfb4e].[none:Band:nk]</cols>
+      </table>
+      <simple-id uuid='{E468F093-018A-42B2-940E-DD8768D53DA8}' />
+    </worksheet>
+    <worksheet name='4b. Q3 Industry'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>RQ3 Industry Share: Divergent Across Tiers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_RQ3 (Group5_Tableau_Dashboard_Data)' name='federated.e9462babea7b4a9e9c0cfb4e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e9462babea7b4a9e9c0cfb4e'>
+            <column caption='Band' datatype='string' name='[Band]' role='dimension' type='nominal' />
+            <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+            <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+            <column caption='N' datatype='integer' name='[N]' role='measure' type='quantitative' />
+            <column caption='Sector' datatype='string' name='[Sector]' role='dimension' type='nominal' />
+            <column-instance column='[Median_Responsiveness]' derivation='Avg' name='[avg:Median_Responsiveness:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Band]' derivation='None' name='[none:Band:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sector]' derivation='None' name='[none:Sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[N]' derivation='Sum' name='[sum:N:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]'>
+            <groupfilter function='level-members' level='[none:Income_group:nk]' />
+          </filter>
+          <filter class='categorical' column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Sector:nk]'>
+            <groupfilter function='member' level='[none:Sector:nk]' member='&quot;Industry&quot;' />
+          </filter>
+          <slices>
+            <column>[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]</column>
+            <column>[federated.e9462babea7b4a9e9c0cfb4e].[none:Sector:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]' />
+              <lod column='[federated.e9462babea7b4a9e9c0cfb4e].[sum:N:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.e9462babea7b4a9e9c0cfb4e].[avg:Median_Responsiveness:qk]</rows>
+        <cols>[federated.e9462babea7b4a9e9c0cfb4e].[none:Band:nk]</cols>
+      </table>
+      <simple-id uuid='{B79C5A46-1BB9-4364-8250-7A75D86EA26B}' />
+    </worksheet>
+    <worksheet name='4c. Q3 Agriculture'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>RQ3 Agriculture Share: Lower Response in Agrarian Tiers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_RQ3 (Group5_Tableau_Dashboard_Data)' name='federated.e9462babea7b4a9e9c0cfb4e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.e9462babea7b4a9e9c0cfb4e'>
+            <column caption='Band' datatype='string' name='[Band]' role='dimension' type='nominal' />
+            <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+            <column caption='Median Responsiveness' datatype='real' name='[Median_Responsiveness]' role='measure' type='quantitative' />
+            <column caption='N' datatype='integer' name='[N]' role='measure' type='quantitative' />
+            <column caption='Sector' datatype='string' name='[Sector]' role='dimension' type='nominal' />
+            <column-instance column='[Median_Responsiveness]' derivation='Avg' name='[avg:Median_Responsiveness:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Band]' derivation='None' name='[none:Band:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sector]' derivation='None' name='[none:Sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[N]' derivation='Sum' name='[sum:N:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]'>
+            <groupfilter function='level-members' level='[none:Income_group:nk]' />
+          </filter>
+          <filter class='categorical' column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Sector:nk]'>
+            <groupfilter function='member' level='[none:Sector:nk]' member='&quot;Agriculture&quot;' />
+          </filter>
+          <slices>
+            <column>[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]</column>
+            <column>[federated.e9462babea7b4a9e9c0cfb4e].[none:Sector:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]' />
+              <lod column='[federated.e9462babea7b4a9e9c0cfb4e].[sum:N:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.e9462babea7b4a9e9c0cfb4e].[avg:Median_Responsiveness:qk]</rows>
+        <cols>[federated.e9462babea7b4a9e9c0cfb4e].[none:Band:nk]</cols>
+      </table>
+      <simple-id uuid='{727C56D9-67C6-4D71-A02E-B8086504322C}' />
+    </worksheet>
+    <worksheet name='5. Fig 1 Scatter'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0f172a' fontname='Tableau Semibold' fontsize='10'>Country-Year Cloud: Real GDP Growth (%) vs. Unemployment Change (pp) — 95.8% Shown</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='DASH_SCATTER_GROWTH (Group5_Tableau_Dashboard_Data)' name='federated.f29e3d51fced42428634b5fc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.f29e3d51fced42428634b5fc'>
+            <column caption='Country' datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column caption='Growth' datatype='real' name='[Growth]' role='measure' type='quantitative' />
+            <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+            <column caption='Year' datatype='integer' name='[Year]' role='dimension' type='ordinal' />
+            <column caption='dU' datatype='real' name='[dU]' role='measure' type='quantitative' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Growth]' derivation='None' name='[none:Growth:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[dU]' derivation='None' name='[none:dU:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.f29e3d51fced42428634b5fc].[none:Income_group:nk]'>
+            <groupfilter function='level-members' level='[none:Income_group:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.f29e3d51fced42428634b5fc].[none:Income_group:nk]</column>
+          </slices>
+          <aggregation value='false' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Book' />
+            <format attr='font-size' value='8.5' />
+            <format attr='color' value='#334155' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' value='#E2E8F0' />
+            <format attr='line-pattern-only' value='dotted' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#94A3B8' />
+            <format attr='stroke-size' value='1' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.f29e3d51fced42428634b5fc].[none:Income_group:nk]' />
+              <lod column='[federated.f29e3d51fced42428634b5fc].[none:Country:nk]' />
+              <lod column='[federated.f29e3d51fced42428634b5fc].[none:Year:ok]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-transparency' value='160' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.f29e3d51fced42428634b5fc].[none:dU:qk]</rows>
+        <cols>[federated.f29e3d51fced42428634b5fc].[none:Growth:qk]</cols>
+      </table>
+      <simple-id uuid='{A7DBD64A-8989-47FC-B9B7-3694FD282998}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='General Public — At a Glance'>
+      <style>
+        <style-rule element='dash-text'>
+          <format attr='font-family' value='Tableau Book' />
+        </style-rule>
+      </style>
+      <size maxheight='860' maxwidth='1360' minheight='860' minwidth='1360' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98604' id='2' param='vert' type-v2='layout-flow' w='99118' x='441' y='698'>
+            <zone forceUpdate='true' h='8372' id='3' type-v2='text' w='99118' x='441' y='698'>
+              <formatted-text>
+                <run fontcolor='#71717a' fontname='Tableau Book' fontsize='9'>General public overview · UN SDG 8 · 183 economies, 1991–2022</run>
+                <run bold='true' fontcolor='#18181b' fontname='Tableau Semibold' fontsize='16'>
+In 42.8% of economic growth years, unemployment did not fall</run>
+                <run fontcolor='#52525b' fontname='Tableau Book' fontsize='10'>
+Lower-income economies experience growth without falling unemployment most often: 49.6% in low-income vs. 35.5% in high-income economies</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#e4e4e7' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+                <format attr='padding' value='8' />
+                <format attr='background-color' value='#f7f7f5' />
+              </zone-style>
+            </zone>
+            <zone h='43953' id='4' name='1a. KPI Tiles' w='99118' x='441' y='9070'>
+              <layout-cache minheight='193' type-h='scalable' type-w='fixed' />
+              <zone-style>
+                <format attr='border-color' value='#e4e4e7' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='6' />
+                <format attr='padding' value='12' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='43953' id='5' name='1b. Decile Decoupling' w='99118' x='441' y='53023'>
+              <layout-cache minheight='193' type-h='scalable' type-w='fixed' />
+              <zone-style>
+                <format attr='border-color' value='#e4e4e7' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='6' />
+                <format attr='padding' value='12' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone forceUpdate='true' h='2325' id='8' type-v2='text' w='99118' x='441' y='96976'>
+              <formatted-text>
+                <run fontcolor='#71717a' fontname='Tableau Book' fontsize='8'>Source: World Bank World Development Indicators via Kaggle (Sharma, 2025) and World Bank Historical Income Classification (2026) · Group 5</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#f7f7f5' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='2' />
+                <format attr='padding' value='4' />
+                <format attr='background-color' value='#f7f7f5' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#f7f7f5' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{0C607F85-8E75-4583-AAA3-B1C68EC97D98}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Government Policymakers — Deep Dive'>
+      <style>
+        <style-rule element='dash-text'>
+          <format attr='font-family' value='Tableau Book' />
+        </style-rule>
+      </style>
+      <size maxheight='1220' maxwidth='1360' minheight='1220' minwidth='1360' />
+      <datasources>
+        <datasource caption='DASH_RQ3 (Group5_Tableau_Dashboard_Data)' name='federated.e9462babea7b4a9e9c0cfb4e' />
+        <datasource caption='DASH_SCATTER_GROWTH (Group5_Tableau_Dashboard_Data)' name='federated.f29e3d51fced42428634b5fc' />
+      </datasources>
+      <datasource-dependencies datasource='federated.e9462babea7b4a9e9c0cfb4e'>
+        <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+        <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <datasource-dependencies datasource='federated.f29e3d51fced42428634b5fc'>
+        <column caption='Income group' datatype='string' name='[Income_group]' role='dimension' type='nominal' />
+        <column-instance column='[Income_group]' derivation='None' name='[none:Income_group:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='99016' id='2' param='vert' type-v2='layout-flow' w='99118' x='441' y='492'>
+            <zone forceUpdate='true' h='5820' id='3' type-v2='text' w='99118' x='441' y='492'>
+              <formatted-text>
+                <run fontcolor='#71717a' fontname='Tableau Book' fontsize='9'>Government policymakers · Structural diagnostics (RQ1–RQ3) · 183 economies, 1991–2022</run>
+                <run bold='true' fontcolor='#18181b' fontname='Tableau Semibold' fontsize='16'>
+Responsiveness rises with income and services share, with no stable weakening threshold</run>
+                <run fontcolor='#52525b' fontname='Tableau Book' fontsize='9'><![CDATA[
+Row 1 (RQ1): Sectoral shifts and group counts (fixed 1991 upper-middle agriculture fell 13.5% to 7.9%) · Row 2 (RQ2): Decile gradient and Fig. 1 scatter (95.8% shown) · Row 3 (RQ3): 20-pp sector bands (N < 20 excluded)]]></run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#e4e4e7' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+                <format attr='padding' value='8' />
+                <format attr='background-color' value='#f7f7f5' />
+              </zone-style>
+            </zone>
+            <zone fixed-size='560' h='45902' id='4' is-fixed='true' param='horz' type-v2='layout-flow' w='99118' x='441' y='6312'>
+              <zone h='45902' id='5' name='2a. Q1 Sector Shifts' w='52573' x='441' y='6312'>
+                <layout-cache cell-count-h='24' minwidth='282' non-cell-size-h='106' type-h='cell' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='45902' id='6' name='2b. Q1 Country Counts' w='46544' x='53014' y='6312'>
+                <layout-cache cell-count-h='4' minwidth='200' non-cell-size-h='106' type-h='cell' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='271' h='22213' id='7' is-fixed='true' param='horz' type-v2='layout-flow' w='99118' x='441' y='52214'>
+              <zone h='22213' id='8' name='3a. Q2 Decile Trend' w='48532' x='441' y='52214'>
+                <layout-cache cell-count-w='10' minheight='213' non-cell-size-w='60' type-h='scalable' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='22213' id='9' name='5. Fig 1 Scatter' w='37792' x='48973' y='52214'>
+                <layout-cache minheight='204' minwidth='147' type-h='scalable' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='22213' id='10' mode='checkdropdown' name='5. Fig 1 Scatter' param='[federated.f29e3d51fced42428634b5fc].[none:Income_group:nk]' type-v2='filter' w='12794' x='86765' y='52214'>
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone h='23442' id='11' param='horz' type-v2='layout-flow' w='99118' x='441' y='74427'>
+              <zone fixed-size='395' h='23442' id='12' is-fixed='true' name='4a. Q3 Services' w='29926' x='441' y='74427'>
+                <layout-cache minheight='173' type-h='scalable' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='342' h='23442' id='13' is-fixed='true' name='4b. Q3 Industry' w='26029' x='30367' y='74427'>
+                <layout-cache minheight='173' type-h='scalable' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='23442' id='14' name='4c. Q3 Agriculture' w='30367' x='56396' y='74427'>
+                <layout-cache cell-count-w='5' minheight='173' non-cell-size-w='60' type-h='scalable' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone h='23442' id='15' mode='checkdropdown' name='4a. Q3 Services' param='[federated.e9462babea7b4a9e9c0cfb4e].[none:Income_group:nk]' type-v2='filter' w='12794' x='86763' y='74427'>
+                <zone-style>
+                  <format attr='border-color' value='#e4e4e7' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='6' />
+                  <format attr='padding' value='12' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone forceUpdate='true' h='1639' id='16' type-v2='text' w='99118' x='441' y='97869'>
+              <formatted-text>
+                <run fontcolor='#71717a' fontname='Tableau Book' fontsize='8'>Source: World Bank World Development Indicators via Kaggle (Sharma, 2025) and World Bank Historical Income Classification (2026) · Two-way FE breakpoint test: no stable weakening threshold · Group 5</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#f7f7f5' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='2' />
+                <format attr='padding' value='4' />
+                <format attr='background-color' value='#f7f7f5' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#f7f7f5' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{B8671E72-2FC3-455A-9038-6BEA1096AD08}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='dashboard' name='General Public — At a Glance'>
+      <viewpoints>
+        <viewpoint name='1a. KPI Tiles'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='1b. Decile Decoupling'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{1DA1E76B-EB08-4054-A7AE-0C28D3E67132}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Government Policymakers — Deep Dive'>
+      <viewpoints>
+        <viewpoint name='2a. Q1 Sector Shifts'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='2b. Q1 Country Counts'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='3a. Q2 Decile Trend'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='4a. Q3 Services'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='4b. Q3 Industry'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='4c. Q3 Agriculture'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='5. Fig 1 Scatter'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{3B61472A-9D1D-4D15-A562-3C73B921EDEE}' />
+    </window>
+    <window class='worksheet' hidden='true' name='1a. KPI Tiles'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0959D11A-A499-4A5E-99DC-87F128CECF40}' />
+    </window>
+    <window class='worksheet' hidden='true' name='1b. Decile Decoupling'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E5E2ACC0-F6E3-47B5-9A6B-5696C13EC56E}' />
+    </window>
+    <window class='worksheet' hidden='true' name='2a. Q1 Sector Shifts'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{64010749-FA0B-4A82-B50C-74148AABF655}' />
+    </window>
+    <window class='worksheet' hidden='true' name='2b. Q1 Country Counts'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{04D6016A-C944-4212-B7E8-5333F655BF20}' />
+    </window>
+    <window class='worksheet' hidden='true' name='3a. Q2 Decile Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2E83D8CF-BC73-4179-8660-9E80F328DB84}' />
+    </window>
+    <window class='worksheet' hidden='true' name='4a. Q3 Services'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F8A54667-5696-4D3D-9ECA-AA175F8380F7}' />
+    </window>
+    <window class='worksheet' hidden='true' name='4b. Q3 Industry'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{56A7F7B7-D08F-4974-AB43-993232EA195D}' />
+    </window>
+    <window class='worksheet' hidden='true' name='4c. Q3 Agriculture'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D09367F9-286D-4322-9677-230B6B51B6A7}' />
+    </window>
+    <window class='worksheet' hidden='true' name='5. Fig 1 Scatter'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0BC291AE-FFB5-45EB-9B29-8C78CB01AF4E}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='General Public — At a Glance' width='192'>
+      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
+      3HMnADtuvh2Pw0JlZQWeghKKvE60ZBjFVUpdVemSnX5/gObWjXid1qVzxVV1bGltQMvEl96f
+      yEiUF3lobGwAoLKykurGVrr2P0c6rxSb6dwuAP/UKL2DExw9eICElmWOvcZcsAQA8BaWUVLg
+      prGlGcVko6WhmptuvYN779xDUUUD1UVOkokY/SdPUl5RwaQ/wr23beWRR57gvk99hvqqYgbH
+      5/ilO26n552fc/OHfpXyIi8tNSU88vizfO4P/pDifCdFZVV4nVZaWlvpOnoYq6eYz3z6Ezz9
+      48cpaN5NsTFJx7TG537zPiwmCy0tdbgLq9ha7+KZN7r448//Di67mZbmZqwOL9VlhVTXN5Dn
+      cPPJj9zKY48/SWXjBoqKiyjIUzh1sofC+i1sbCynpaWF1oYKfvDov/OZ3/s8G9c1YFid3LOr
+      lfzyZhpb1pGZPcWC4aC2vITmlkac3kIqS3wUl+Sz/8gQv3f/x2mo8nG0o4/mLTtRwlM4S2vZ
+      snkTRfkuWloaaT/wBgtqHrdvKuOp17q5bddGnE4nhw4cpL51I1u2rsfl9lFdXsiGm+/CHp9m
+      bD7Kzp078Xjzqa0sprK2EbvZjH+ilyM9o/zGpz9NXUUxBZUtrCsyeOnQEH/4e79FldfEYMTK
+      R2/dCoqVlsYafCWVFLht/PJ999FzvB3F4WPz+mZKKmvwOi1s27WH0a73sPgqKauoQomOMhzQ
+      2L5tC5UlPu6+917e+fmLFNW2snXrVuwmFuNuqsFb2sj6Unnp/Q21Rbz65lFu2rIeALvbR3N9
+      Je1HOrhp101sWt+ylLeK3DYmQyqB0VNUtqzHqlx/AeRQL1CK7/7LgyRtXn73dz+Lw3J1I1DP
+      /vgRGnZ+iLa60kvffJqQfxarp+i8X8LL4e1X99Kw815K3eYLXv/Bg1/nw7/5eUq99it+Ry6R
+      QwIQCM5HDMQLchohAEFOIwQgyGmEAAQ5zTnu0KpqYDZfuHdBIFiLnCMAs9l82oVYIMgNRBVI
+      kNMIAQhyGiEAQU5zUQEYhk4snmBuzp9VRKMjY+iGQTqd4f0z/RaCIQC0dJJI/PyJ9GAQyWKi
+      +hlbNE0Dw1hyTLtICtA0HU3T0DSN4GkbQn4/6dOPqaqKruvoZ02gV9UMGXXRM0tPx5mamsYf
+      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
+      +IgKVi//H2VtKk5yl8n0AAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Government Policymakers — Deep Dive' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>

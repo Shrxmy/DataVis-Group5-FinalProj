@@ -1,0 +1,9 @@
+income_group,year,agriculture,industry,services,n_countries
+High income,1991,5.71,28.358,65.932,30
+High income,2022,3.7096,22.5068,73.7836,57
+Low income,1991,63.5926,10.7237,25.6836,52
+Low income,2022,56.9211,10.6197,32.4592,21
+Lower-middle income,1991,33.9223,21.2996,44.7781,58
+Lower-middle income,2022,32.6572,19.1578,48.1851,51
+Upper-middle income,1991,13.4777,26.7501,59.7722,24
+Upper-middle income,2022,19.3407,22.0769,58.5824,47
