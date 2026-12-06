@@ -9,7 +9,7 @@
 
 ## Published Dashboards
 - **SAS Visual Analytics Dashboard (6 pages):** [Growth Without Jobs – Group 5 Dashboard](https://vfl-053.engage.sas.com/SASVisualAnalytics/?reportUri=/reports/reports/d37d8f9e-f737-4c23-8f77-01e866a7aef6) *(requires SAS Viya for Learners sign-in)*
-- **Tableau Public Dashboard (2 audience views):** [Growth Without Jobs – Group 5 DataViz (Public Mirror)](https://public.tableau.com/app/profile/joevanni.paulo.gumban/viz/Group5_SAS_Mirror_Dashboard/GeneralPublicAtaGlance) *(no sign-in required)*
+- **Tableau Public Dashboard (6 views, Figures 4–9):** [Growth Without Jobs – Group 5 DataViz (Public Mirror)](https://public.tableau.com/app/profile/joevanni.paulo.gumban/viz/Group5_SAS_Mirror_Dashboard/GeneralPublicAtaGlance) *(no sign-in required)*
 
 ---
 
@@ -27,9 +27,9 @@
 │   ├── Group5_SAS_Viya_Dashboard_Tables.sas            # SAS Viya CAS table generation pipeline
 │   ├── crosscheck_dashboard_tables.py                  # Independent Python verification of all SAS metrics
 │   ├── export_tableau_dashboard_data.py                # Exports SAS-identical Excel tables from master CSV
-│   └── build_clean_tableau_2026.py                     # Generates the 2-tab Tableau Desktop dashboard (.twb)
+│   └── build_clean_tableau_2026.py                     # Generates the 6-tab Tableau Desktop dashboard (.twb)
 ├── workbooks/
-│   ├── Group5_SAS_Mirror_Dashboard.twb                 # Tableau Desktop workbook (General Public & Policymakers tabs)
+│   ├── Group5_SAS_Mirror_Dashboard.twb                 # Tableau Desktop workbook (Figures 4–9, mirrors the SAS pages)
 │   └── Group 5 - Tableau Prep Flow.tfl                 # Tableau Prep data cleaning flow
 └── visualizations/
     ├── eda/                                            # Preliminary EDA figures (Figures 1–3 + histograms)
@@ -53,7 +53,7 @@ From the project root (with `data/Cleaned_Dataviz_Dataset_Enriched_Analysis.csv`
 2. Execute `scripts/Group5_SAS_Viya_Dashboard_Tables.sas` in SAS Studio / Compute to build and promote all `CASUSER.DASH_*` global tables feeding the SAS Visual Analytics report.
 
 ### 3. Tableau Desktop / Tableau Public
-1. Open `workbooks/Group5_SAS_Mirror_Dashboard.twb` in Tableau Desktop (repoint the Excel connection to `data/Group5_Tableau_Dashboard_Data.xlsx` if moved to another machine).
+1. Open `workbooks/Group5_SAS_Mirror_Dashboard.twb` in Tableau Desktop (repoint the Excel connection to `data/Group5_Tableau_Dashboard_Data.xlsx` if moved to another machine, then re-create the extracts via **Data → Extract Data**, since Tableau Public requires extracts).
 2. Publish via **Server → Tableau Public → Save to Tableau Public** with **Show Sheets as Tabs** enabled.
 
 ---
