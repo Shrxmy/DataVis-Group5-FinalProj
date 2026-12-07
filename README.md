@@ -9,7 +9,7 @@
 
 ## Published Dashboards
 - **SAS Visual Analytics Dashboard (6 pages):** [Growth Without Jobs – Group 5 Dashboard](https://vfl-053.engage.sas.com/SASVisualAnalytics/?reportUri=/reports/reports/d37d8f9e-f737-4c23-8f77-01e866a7aef6) *(requires SAS Viya for Learners sign-in)*
-- **Tableau Public Dashboard (6 views, Figures 4–9):** [Growth Without Jobs – Group 5 DataViz (Public Mirror)](https://public.tableau.com/app/profile/joevanni.paulo.gumban/viz/Group5_SAS_Mirror_Dashboard/GeneralPublicAtaGlance) *(no sign-in required)*
+- **Tableau Public Dashboard (7 views: Figures 4–9 plus a policymaker overview):** [Growth Without Jobs – Group 5 DataViz (Public Mirror)](https://public.tableau.com/app/profile/joevanni.paulo.gumban/viz/Group5_SAS_Mirror_Dashboard/GeneralPublicAtaGlance) *(no sign-in required)*
 
 ---
 
@@ -29,7 +29,7 @@
 │   ├── export_tableau_dashboard_data.py                # Exports SAS-identical Excel tables from master CSV
 │   └── build_clean_tableau_2026.py                     # Generates the 6-tab Tableau Desktop dashboard (.twb)
 ├── workbooks/
-│   ├── Group5_SAS_Mirror_Dashboard.twb                 # Tableau Desktop workbook (Figures 4–9, mirrors the SAS pages)
+│   ├── Group5_SAS_Mirror_Dashboard.twb                 # Tableau Desktop workbook (Figures 4–9 + policymaker overview, mirrors the SAS pages)
 │   └── Group 5 - Tableau Prep Flow.tfl                 # Tableau Prep data cleaning flow
 └── visualizations/
     ├── eda/                                            # Preliminary EDA figures (Figures 1–3 + histograms)
